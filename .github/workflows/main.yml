@@ -6,5 +6,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v7.0.1
+              jdx/mise-action
       - name: List files
-        run: ls -la
+        run: mise run setup
+             mise run lint
+             mise run test
