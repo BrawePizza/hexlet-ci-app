@@ -25,3 +25,4 @@ jobs:
           mise run setup
           mise run lint
           mise run test
+ 
